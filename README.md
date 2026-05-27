@@ -1,3 +1,3 @@
 # firstOne
-this my first repositories.
+this my first repository.
 Author : Neeraj
